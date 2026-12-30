@@ -1,0 +1,9 @@
+# Secret keys
+.env
+
+# Python's own folder of installed tools
+.venv/
+
+# Temporary files Python makes
+__pycache__/
+.pytest_cache/
